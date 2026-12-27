@@ -54,6 +54,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/vibhorg62/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/vibhorg62/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vibhorg62/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3894-traffic-signal-color](https://github.com/vibhorg62/DSA/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vibhorg62/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/vibhorg62/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -280,6 +281,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/vibhorg62/DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vibhorg62/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vibhorg62/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/vibhorg62/DSA/tree/master/3894-traffic-signal-color) |
 ## Minimax
 |  |
 | ------- |
@@ -354,6 +356,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/vibhorg62/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/vibhorg62/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/vibhorg62/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vibhorg62/DSA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
