@@ -165,6 +165,7 @@
 | [3876-construct-uniform-parity-array-ii](https://github.com/vibhorg62/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/vibhorg62/DSA/tree/master/3904-smallest-stable-index-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vibhorg62/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vibhorg62/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
@@ -297,6 +298,7 @@
 | [2256-minimum-average-difference](https://github.com/vibhorg62/DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vibhorg62/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3904-smallest-stable-index-ii](https://github.com/vibhorg62/DSA/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vibhorg62/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |
